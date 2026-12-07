@@ -1,0 +1,431 @@
+/*AIRTEL STYLESHEET*/
+
+:root {
+    --airtel-red: #E40000;
+    --airtel-red-dark: #B80000;
+    --airtel-red-soft: #FFF2F2;
+    --dark-charcoal: #1A1A1A;
+    --text-muted: #555555;
+    --bg-light: #F7F8FA;
+    --pure-white: #FFFFFF;
+    --border-light: #EAEAEA;
+    --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.06);
+    --shadow-md: 0 10px 25px rgba(228, 0, 0, 0.12);
+}
+
+   /*GENERAL & TYPOGRAPHY*/
+
+body {
+    font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    color: var(--dark-charcoal);
+    background-color: var(--pure-white);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 700;
+    color: var(--dark-charcoal);
+}
+
+a {
+    text-decoration: none;
+    transition: all 0.25s ease-in-out;
+}
+
+
+  /* NAVBAR*/
+    
+
+.airtel-navbar {
+    background-color: var(--airtel-red);
+    box-shadow: 0 4px 15px rgba(228, 0, 0, 0.2);
+    padding: 0.6rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1030;
+}
+
+/* White behind logo so airtel logo  */
+.airtel-navbar .navbar-brand {
+    background-color: var(--pure-white);
+    padding: 6px 14px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.airtel-navbar .navbar-nav .nav-link {
+    color: var(--pure-white);
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding: 0.6rem 1rem;
+    margin: 0 2px;
+    border-radius: 50px; 
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.airtel-navbar .navbar-nav .nav-link:hover,
+.airtel-navbar .navbar-nav .nav-link.active {
+    background-color: var(--pure-white);
+    color: var(--airtel-red) !important;
+}
+
+/* Dropdown Menu */
+.airtel-navbar .dropdown-menu {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+    padding: 0.5rem;
+    margin-top: 0.5rem;
+}
+
+.airtel-navbar .dropdown-item {
+    border-radius: 8px;
+    font-weight: 500;
+    color: var(--dark-charcoal);
+    padding: 0.55rem 1rem;
+}
+
+.airtel-navbar .dropdown-item:hover {
+    background-color: var(--airtel-red-soft);
+    color: var(--airtel-red);
+}
+
+/* Navbar Social Icons */
+.airtel-social-links a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.18);
+    color: var(--pure-white);
+    font-size: 1rem;
+}
+
+.airtel-social-links a:hover {
+    background-color: var(--pure-white);
+    color: var(--airtel-red);
+    transform: translateY(-2px);
+}
+
+/*
+   HERO CAROUSEL*/
+
+#homeCarousel {
+    background-color: var(--dark-charcoal);
+}
+
+.carousel-img {
+    height: 75vh;
+    min-height: 600px;
+    max-height: 780px;
+    object-fit: cover;
+    filter: brightness(0.92);
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: var(--airtel-red);
+    border-radius: 50%;
+    padding: 1.4rem;
+    background-size: 55%;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* 
+   FEATURED PROGRAMMES SECTION & CAROUSEL
+ */
+
+.featured-programmes {
+    background-color: var(--bg-light);
+    position: relative;
+}
+
+.featured-programmes h2 {
+    font-size: 2.1rem;
+    color: var(--dark-charcoal);
+    position: relative;
+    display: inline-block;
+    padding-bottom: 10px;
+}
+
+/* Airtel-style red underline accent */
+.featured-programmes h2::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 4px;
+    background-color: var(--airtel-red);
+    border-radius: 2px;
+}
+
+.featured-programmes .text-center p {
+    color: var(--text-muted);
+    font-size: 1.05rem;
+    margin-top: 8px;
+}
+
+/* Programme Carousel Structure */
+.programme-carousel {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.programme-viewport {
+    overflow: hidden;
+    width: 100%;
+    padding: 15px 5px;
+}
+
+.programme-track {
+    display: flex;
+    gap: 24px;
+    transition: transform 0.45s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+/* Responsive Card Sizing inside Track */
+.programme-card-item {
+    flex: 0 0 calc(33.333% - 16px);
+    min-width: 280px;
+}
+
+@media (max-width: 991px) {
+    .programme-card-item {
+        flex: 0 0 calc(50% - 12px);
+    }
+}
+
+@media (max-width: 576px) {
+    .programme-card-item {
+        flex: 0 0 100%;
+    }
+}
+
+/* Programme Cards */
+.programme-card {
+    border: 1px solid var(--border-light);
+    border-radius: 16px;
+    overflow: hidden;
+    background-color: var(--pure-white);
+    box-shadow: var(--shadow-sm);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.programme-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-md);
+    border-color: var(--airtel-red);
+}
+
+.programme-card-img {
+    height: 210px;
+    object-fit: cover;
+    border-bottom: 3px solid var(--airtel-red);
+}
+
+.programme-card .card-body {
+    display: flex;
+    flex-direction: column;
+    padding: 1.5rem;
+}
+
+.programme-card .card-title {
+    font-size: 1.2rem;
+    color: var(--dark-charcoal);
+    margin-bottom: 0.75rem;
+}
+
+.programme-card .card-text {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    margin-bottom: 1.5rem;
+}
+
+
+.programme-card .btn-outline-success {
+    color: var(--airtel-red);
+    border: 2px solid var(--airtel-red);
+    border-radius: 50px;
+    font-weight: 600;
+    padding: 0.5rem 1.4rem;
+    align-self: flex-start;
+}
+
+.programme-card .btn-outline-success:hover {
+    background-color: var(--airtel-red);
+    border-color: var(--airtel-red);
+    color: var(--pure-white);
+}
+
+/* Carousel */
+.programme-control {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: none;
+    background-color: var(--pure-white);
+    color: var(--airtel-red);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.programme-control:hover {
+    background-color: var(--airtel-red);
+    color: var(--pure-white);
+}
+
+.programme-prev {
+    left: -18px;
+}
+
+.programme-next {
+    right: -18px;
+}
+
+@media (max-width: 768px) {
+    .programme-prev {
+        left: 5px;
+    }
+    .programme-next {
+        right: 5px;
+    }
+}
+
+/*
+   FOOTER */
+
+.site-footer {
+    background-color: var(--dark-charcoal);
+    color: #CCCCCC;
+    padding: 4rem 0 1.5rem;
+    border-top: 5px solid var(--airtel-red);
+}
+
+.footer-logo {
+    height: 48px;
+    width: auto;
+    background-color: var(--pure-white);
+    padding: 4px 10px;
+    border-radius: 8px;
+}
+
+.footer-brand h4 {
+    color: var(--pure-white);
+    font-weight: 800;
+    letter-spacing: 0.5px;
+}
+
+.footer-tagline {
+    color: var(--airtel-red);
+    font-weight: 600;
+    font-size: 0.9rem;
+    margin-top: 0.5rem;
+}
+
+.footer-heading {
+    color: var(--pure-white);
+    font-size: 1.1rem;
+    margin-bottom: 1.25rem;
+    position: relative;
+    padding-bottom: 8px;
+}
+
+.footer-heading::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 35px;
+    height: 3px;
+    background-color: var(--airtel-red);
+    border-radius: 2px;
+}
+
+.footer-links,
+.footer-contact {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li,
+.footer-contact li {
+    margin-bottom: 0.65rem;
+    font-size: 0.95rem;
+}
+
+.footer-links a,
+.footer-contact a {
+    color: #CCCCCC;
+}
+
+.footer-links a:hover,
+.footer-contact a:hover {
+    color: var(--airtel-red);
+    padding-left: 4px;
+}
+
+.footer-contact i {
+    color: var(--airtel-red);
+    margin-right: 10px;
+    font-size: 1rem;
+}
+
+/* Footer Social Links */
+.footer-social-links {
+    display: flex;
+    gap: 10px;
+    margin-top: 1.25rem;
+}
+
+.footer-social-links a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.08);
+    color: var(--pure-white);
+    font-size: 1.1rem;
+}
+
+.footer-social-links a:hover {
+    background-color: var(--airtel-red);
+    color: var(--pure-white);
+    transform: translateY(-3px);
+}
+
+/* Footer Bottom Bar */
+.footer-bottom {
+    margin-top: 3rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    font-size: 0.9rem;
+    color: #999999;
+}
+
+.footer-bottom p:last-child {
+    color: var(--pure-white);
+    font-weight: 600;
+}
