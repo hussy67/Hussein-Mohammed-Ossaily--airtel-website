@@ -216,72 +216,86 @@
 
 
 
-    <!-- FEATURED PROGRAMMES CAROUSEL -->
-  <section class="featured-programmes py-5">
+ <!-- FEATURED PROGRAMMES CAROUSEL -->
+<section class="featured-programmes py-5">
   <div class="container">
     <div class="text-center mb-4">
       <h2>Our Hot Offers!!!</h2>
-      <h2>Discover the best deals and services you get when using Airtel.</h2>
+      <p class="lead">Discover the best deals and services you get when using Airtel.</p>
     </div>
 
-    <!-- Programme carousel -->
-    <div class="programme-carousel" id="programmeCarousel">
-      <!-- Previous button -->
-      <button type="button" class="programme-control programme-prev" id="programmePrev" aria-label="Previous programme">
-        <i class="bi bi-chevron-left"></i>
+    <!-- Bootstrap Carousel -->
+    <div id="programmeCarousel" class="carousel slide" data-bs-ride="carousel">
+      
+      <!-- Carousel Slides -->
+      <div class="carousel-inner">
+        
+        <!-- CARD 1: Airtel money (Must have 'active' class) -->
+        <div class="carousel-item active">
+          <div class="row justify-content-center">
+            <div class="col-12 col-md-8 col-lg-6">
+              <div class="card programme-card h-100">
+                <img src="FB_IMG_1796224818506.jpg" class="card-img-top programme-card-img" alt="Airtel Money">
+                <div class="card-body d-flex flex-column">
+                  <h5 class="card-title">Airtel Money Services</h5>
+                  <p class="card-text">Purchase goods and services, using your mobile device with ease by scanning a QR code.</p>
+                  <a href="#" class="btn btn-outline-success mt-auto">Learn More</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 2: Borrowing money -->
+        <div class="carousel-item">
+          <div class="row justify-content-center">
+            <div class="col-12 col-md-8 col-lg-6">
+              <div class="card programme-card h-100">
+                <img src="FB_IMG_1796224891861.jpg" class="card-img-top programme-card-img" alt="Borrowing money">
+                <div class="card-body d-flex flex-column">
+                  <h5 class="card-title">Borrowing money with Airtel</h5>
+                  <p class="card-text">Borrowing money never became so easy with the help of Airtel Malawi.</p>
+                  <a href="#" class="btn btn-outline-success mt-auto">Learn More</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 3: 5G network -->
+        <div class="carousel-item">
+          <div class="row justify-content-center">
+            <div class="col-12 col-md-8 col-lg-6">
+              <div class="card programme-card h-100">
+                <img src="FB_IMG_1796224840738.jpg" class="card-img-top programme-card-img" alt="5G">
+                <div class="card-body d-flex flex-column">
+                  <h5 class="card-title">5G network</h5>
+                  <p class="card-text">5G network is now available across the whole country making network speeds improved.</p>
+                  <a href="#" class="btn btn-outline-success mt-auto">Learn More</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div> <!-- End carousel-inner -->
+
+      <!-- Previous Arrow Button -->
+      <button class="carousel-control-prev" type="button" data-bs-target="#programmeCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon bg-dark rounded-circle p-3" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
       </button>
 
-      <!-- Visible carousel area -->
-      <div class="programme-viewport" id="programmeViewport">
-        <!-- Moving track -->
-        <div class="programme-track" id="programmeTrack">
-          
-          <!-- CARD 1: Airtel money -->
-          <div class="programme-card-item">
-            <div class="card programme-card h-100">
-              <img src="FB_IMG_1796224818506.jpg" class="card-img-top programme-card-img" alt="Airtelmoney">
-              <div class="card-body d-flex flex-column">
-                <h5 class="card-title">Airtel Money Services</h5>
-                <p class="card-text">Purchase goods and services, using your mobile device with ease by scanning a QR code.</p>
-                <a href="#" class="btn btn-outline-success mt-auto">Learn More</a>
-              </div>
-            </div>
-          </div>
-
-          <!-- CARD 2: Borrowing money -->
-          <div class="programme-card-item">
-            <div class="card programme-card h-100">
-              <img src="FB_IMG_1796224891861.jpg" class="card-img-top programme-card-img" alt="Borrowing money">
-              <div class="card-body d-flex flex-column">
-                <h5 class="card-title">Borrowing money with Airtel</h5>
-                <p class="card-text">Borrowing money never became so easy with the help of Airtel Malawi.</p>
-                <a href="#" class="btn btn-outline-success mt-auto">Learn More</a>
-              </div>
-            </div>
-          </div>
-
-          <!-- CARD 3: 5G network -->
-          <div class="programme-card-item">
-            <div class="card programme-card h-100">
-              <img src="FB_IMG_1796224840738.jpg" class="card-img-top programme-card-img" alt="5G">
-              <div class="card-body d-flex flex-column">
-                <h5 class="card-title">5G network</h5>
-                <p class="card-text">5G network is now available across the whole country making network speeds improved.</p>
-                <a href="#" class="btn btn-outline-success mt-auto">Learn More</a>
-              </div>
-            </div>
-          </div>
-
-        </div> <!-- End programme-track -->
-      </div> <!-- End programme-viewport -->
-
-      <!-- Next button (Now properly inside programmeCarousel) -->
-      <button type="button" class="programme-control programme-next" id="programmeNext" aria-label="Next programme">
-        <i class="bi bi-chevron-right"></i>
+      <!-- Next Arrow Button -->
+      <button class="carousel-control-next" type="button" data-bs-target="#programmeCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon bg-dark rounded-circle p-3" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
       </button>
-    </div> <!-- End programme-carousel -->
+
+    </div> <!-- End programmeCarousel -->
   </div>
 </section>
+
 
     </main>
 
